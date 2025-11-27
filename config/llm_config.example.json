@@ -1,0 +1,7 @@
+{
+    "provider": "google",
+    "api_key": "YOUR_API_KEY",
+    "endpoint": "https://your-model-endpoint.com",
+    "deployment_name": "your-deployment-name",
+    "model": "gemini-1.5-flash"
+} 
